@@ -362,3 +362,8 @@
 - Диаграмма активности: [Activity.png](../uml/uml/images/Activity.png)
 - Диаграмма состояний: [State.png](../uml/uml/images/State.png)
 - Диаграмма последовательности: [Sequence.png](../uml/uml/images/Sequence.png)
+
+**Архитектурные и структурные модели (UML):**
+- Диаграмма классов: [Class.png](../uml/uml/images/Class.png)
+- Диаграмма компонентов: [Component.png](../uml/uml/images/Component.png)
+- Диаграмма развертывания: [Deployment.png](../uml/uml/images/Deployment.png)
